@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lyna Iftene · Portfolio · Alternance Master MIAGE / AMOA 2027</title>
+<meta name="claude:search" content="Portfolio professionnel sobre d'une étudiante en informatique qui cherche une alternance en Master MIAGE / AMOA. On y lit son profil, ses projets avec résultats chiffrés, son parcours, ses compétences et ses langues. Mise en page claire sur fond blanc, style CV en ligne.">
+<meta name="description" content="Lyna Iftene, étudiante en L3 Informatique à l'Université de Caen Normandie. Recherche une alternance de 24 mois en Master MIAGE / AMOA à partir de septembre 2027.">
+<meta property="og:title" content="Lyna Iftene · Portfolio"><meta property="og:image" content="https://lynaiftene6.github.io/assets/og.jpg"><meta property="og:url" content="https://lynaiftene6.github.io/pro/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4e8c'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Georgia' text-anchor='middle' fill='white'%3ELI%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Fraunces;src:url(../assets/fonts/fraunces-latin-full-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Nunito;src:url(../assets/fonts/nunito-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Nunito;src:url(../assets/fonts/nunito-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Nunito;src:url(../assets/fonts/nunito-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--ink:#1b1f2a;--soft:#5b6170;--line:#e4e7ee;--bg:#fff;--surf:#f5f7fa;--acc:#1f4e8c}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:16.5px/1.6 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{font-family:Fraunces,serif;font-weight:600;font-size:19px;text-decoration:none;color:var(--ink)}
+nav ul{display:flex;gap:22px;list-style:none;font-weight:700;font-size:14.5px}
+nav ul a{color:var(--soft);text-decoration:none}nav ul a:hover{color:var(--acc)}
+header{padding:64px 0 40px;border-bottom:1px solid var(--line)}
+.avatar{float:right;width:150px;height:150px;border-radius:50%;object-fit:cover;margin:0 0 16px 24px;border:4px solid #fff;box-shadow:0 0 0 1px var(--line),0 10px 24px rgba(27,31,42,.12)}
+.kpis{clear:both}
+@media (max-width:760px){.avatar{float:none;display:block;width:110px;height:110px;margin:0 0 14px}}
+.kick{font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+h1{font-size:clamp(40px,6vw,60px);margin:8px 0 8px}
+.role{font-size:clamp(18px,2.2vw,21px);font-weight:700;color:var(--ink)}
+.meta{color:var(--soft);margin-top:6px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:11px 18px;border-radius:8px;font-weight:800;font-size:14.5px;text-decoration:none;border:1.5px solid var(--line);color:var(--ink);background:#fff}
+.btn:hover{border-color:var(--acc);color:var(--acc)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}.btn.pri:hover{background:#173d6f;color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px}
+.kpi{background:var(--surf);border-radius:10px;padding:16px 18px}
+.kpi b{display:block;font-family:Fraunces,serif;font-size:30px;font-weight:600;color:var(--acc);line-height:1.1}
+.kpi span{font-size:14px;color:var(--soft)}
+section{padding:56px 0 20px}
+h2{font-size:30px;margin-bottom:6px}
+.lead{color:var(--soft);max-width:720px;margin-bottom:26px}
+.profil{font-size:18px;max-width:820px}
+.projs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.proj{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.pimg{display:block;height:190px;background:var(--surf);border-bottom:1px solid var(--line)}
+.pimg img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pimg.fit img{object-fit:contain;background:#2b2f3a}
+.pimg.ph{display:grid;place-items:center;font-size:44px}
+.pbody{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.proj h3{font-size:21px}
+.psub{font-weight:700;color:var(--ink);margin-top:2px}
+.pwhen{font-size:14px;color:var(--soft);margin:2px 0 10px}
+.proj ul{padding-left:18px;margin-bottom:10px}.proj li{margin-bottom:4px}
+.ptools{font-size:14px;color:var(--soft);margin-top:auto;padding-top:6px}
+.lnk{font-weight:800;font-size:14px;margin-top:8px;text-decoration:none}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+h3.col{font-size:20px;margin-bottom:12px}
+.tl{list-style:none}
+.tl li{display:grid;grid-template-columns:130px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.when{font-weight:800;font-size:14px;color:var(--acc)}
+.tl h4{font-size:16.5px}
+.org{font-size:14px;color:var(--soft);font-weight:700}
+.tl p:last-child{font-size:15px;margin-top:3px}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sk{background:var(--surf);border-radius:10px;padding:14px 18px}
+.sk h4{font-size:15.5px;margin-bottom:4px}
+.sk p{font-size:15px;color:var(--soft)}
+.langs{display:flex;flex-wrap:wrap;gap:10px}
+.lang{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px}.lang b{margin-right:6px}
+footer{margin-top:56px;padding:34px 0 44px;background:var(--surf);border-top:1px solid var(--line)}
+footer h2{font-size:26px}
+.small{font-size:13.5px;color:var(--soft);margin-top:22px}
+@media (max-width:760px){nav ul{display:none}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.projs,.cols,.skills{grid-template-columns:1fr}.tl li{grid-template-columns:1fr;gap:2px}header{padding-top:40px}}
+@media print{nav,.cta,.pimg{display:none}section{padding-top:24px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#">Lyna Iftene</a><ul><li><a href="#projets">Projets</a></li><li><a href="#parcours">Parcours</a></li><li><a href="#competences">Compétences</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<header><div class="wrap">
+  <img class="avatar" src="../assets/lyna.jpg" alt="Lyna Iftene" width="150" height="150">
+  <div class="kick">Alternance · Master MIAGE / AMOA · septembre 2027</div>
+  <h1>Lyna Iftene</h1>
+  <p class="role">Étudiante en L3 Informatique · future assistante cheffe de projet SI / AMOA</p>
+  <p class="meta">Université de Caen Normandie · 24 mois à partir de septembre 2027 · mobile dans toute la France</p>
+  <div class="cta">
+    <a class="btn pri" href="../assets/CV_Lyna_Iftene.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
+    <a class="btn" href="mailto:lynaiftene7@gmail.com?subject=Alternance%202027">lynaiftene7@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/lyna-iftene" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a class="btn" href="https://github.com/LynaIftene6" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b>8</b><span>projets menés, seule, en binôme ou en équipe</span></div>
+    <div class="kpi"><b>10</b><span>équipiers coordonnés chez Domino's</span></div>
+    <div class="kpi"><b>C2</b><span>en anglais (EF SET 81/100), 5 langues</span></div>
+    <div class="kpi"><b>18/20</b><span>en maths au bac, mention Très Bien</span></div>
+  </div>
+</div></header>
+<main>
+<section id="profil"><div class="wrap"><h2>Profil</h2><p class="profil">Étudiante en 3e année de Licence Informatique à l&#x27;Université de Caen Normandie, je recherche une alternance de 24 mois en Master MIAGE ou équivalent à partir de septembre 2027, sur un poste d&#x27;assistante cheffe de projet SI, AMOA ou business analyst. Je fais le lien entre le métier et la technique : recueil des besoins, user stories, maquettes et développement. Mobile dans toute la France.</p></div></section>
+<section id="projets"><div class="wrap"><h2>Projets</h2><p class="lead">Une sélection de projets universitaires et personnels, avec mon rôle et les résultats obtenus.</p>
+  <div class="projs"><article class="proj"><a class="pimg" href="../assets/bt-1.jpg" target="_blank" rel="noopener"><img src="../assets/bt-1.jpg" alt="Baguette Travel" loading="lazy"></a><div class="pbody"><h3>Baguette Travel</h3><p class="psub">Planificateur de voyage piloté par l&#x27;IA</p><p class="pwhen">mars 2026 · 3 semaines · équipe mixte Informatique &amp; GEA</p><ul><li>Idéation du produit en équipe, jusqu&#x27;au pitch de crowdfunding</li><li>Traduction des besoins métier en fonctionnalités, puis construction de l&#x27;application sur Base44</li><li>Présentation de l&#x27;application lors du pitch</li></ul><p class="ptools">IA générative · Base44 · gestion de projet</p></div></article><article class="proj"><a class="pimg" href="../assets/flora-1.jpg" target="_blank" rel="noopener"><img src="../assets/flora-1.jpg" alt="FloraConcours" loading="lazy"></a><div class="pbody"><h3>FloraConcours</h3><p class="psub">Plateforme de concours de compositions florales</p><p class="pwhen">automne 2026 · projet d&#x27;équipe · L3</p><ul><li>Recueil des besoins de 4 profils d&#x27;utilisateurs, 20 user stories priorisées, 5 jalons</li><li>Du zoning aux wireframes, puis aux maquettes finales sur Figma</li><li>Mon rôle : maquettes Figma, rédaction du backlog, centralisation des notes sur Notion</li></ul><p class="ptools">Figma · Agile · Trello · Notion</p></div></article><article class="proj"><a class="pimg" href="../assets/blocs-1.jpg" target="_blank" rel="noopener"><img src="../assets/blocs-1.jpg" alt="Le monde des blocs" loading="lazy"></a><div class="pbody"><h3>Le monde des blocs</h3><p class="psub">Fil rouge IA : planification, contraintes et data mining</p><p class="pwhen">sept. → déc. 2026 · en binôme · L3</p><ul><li>4 approches : planification (BFS, DFS, Dijkstra, A* avec heuristique maison), CSP, Apriori</li><li>A* explore 25 fois moins de nœuds que BFS</li><li>Interface graphique qui exécute le plan pas à pas</li></ul><p class="ptools">Java · planification · CSP · data mining</p></div></article><article class="proj"><a class="pimg" href="../assets/jc-1.jpg" target="_blank" rel="noopener"><img src="../assets/jc-1.jpg" alt="Jeu de combat au tour par tour" loading="lazy"></a><div class="pbody"><h3>Jeu de combat au tour par tour</h3><p class="psub">Méthodes de conception</p><p class="pwhen">sept. → nov. 2026 · en binôme · L3</p><ul><li>Architecture MVC en 9 packages, 4 design patterns (Observer, Command, Factory, Proxy)</li><li>130 tests unitaires JUnit 5, Javadoc et rapport</li><li>1 000 parties simulées pour comparer 3 IA</li></ul><p class="ptools">Java 21 · Swing · Maven · JUnit 5</p></div></article><article class="proj"><a class="pimg" href="../assets/hashlife.jpg" target="_blank" rel="noopener"><img src="../assets/hashlife.jpg" alt="Jeu de la Vie · HashLife" loading="lazy"></a><div class="pbody"><h3>Jeu de la Vie · HashLife</h3><p class="psub">Algorithmique avancée</p><p class="pwhen">janv. → avril 2026 · L2</p><ul><li>Algorithme HashLife : saute un nombre exponentiel de générations en un pas</li><li>Interface Java Swing (zoom, déplacement), benchmark naïf vs HashLife</li><li>Multi-threading, patterns Composite, Strategy et MVC</li></ul><p class="ptools">Java · Swing · design patterns</p><a class="lnk" href="https://github.com/LynaIftene6/Jeu-de-la-vie-HashLife---Java" target="_blank" rel="noopener">Code sur GitHub ↗</a></div></article><article class="proj"><a class="pimg fit" href="../assets/taquin.jpg" target="_blank" rel="noopener"><img src="../assets/taquin.jpg" alt="Jeu du Taquin" loading="lazy"></a><div class="pbody"><h3>Jeu du Taquin</h3><p class="psub">Interface graphique en MVC</p><p class="pwhen">mars → avril 2026 · projet d&#x27;équipe · L2</p><ul><li>Responsable de toute la partie Vue : console et Java Swing</li><li>Synchronisation avec le Modèle via le pattern Observateur</li><li>Séparation stricte des responsabilités</li></ul><p class="ptools">Java · Swing · MVC</p><a class="lnk" href="https://github.com/LynaIftene6/Jeu-Du-Taquin" target="_blank" rel="noopener">Code sur GitHub ↗</a></div></article><article class="proj"><a class="pimg" href="../assets/web-1.jpg" target="_blank" rel="noopener"><img src="../assets/web-1.jpg" alt="Site web &amp; jeu du Snake" loading="lazy"></a><div class="pbody"><h3>Site web &amp; jeu du Snake</h3><p class="psub">Premiers projets</p><p class="pwhen">2024 → 2025 · L1</p><ul><li>Site statique « I can see music » en HTML5 sémantique et CSS3 responsive</li><li>Jeu du Snake en Python orienté objet avec Tkinter</li></ul><p class="ptools">HTML / CSS · Python · POO</p><a class="lnk" href="https://github.com/LynaIftene6/Site-Web-L1-Informatique" target="_blank" rel="noopener">Code sur GitHub ↗</a></div></article><article class="proj"><div class="pimg ph"><svg width="64" height="56" viewBox="0 0 64 56" aria-hidden="true"><path d="M4 22h56v30H4z" fill="none" stroke="#1f4e8c" stroke-width="3"/><path d="M4 22 L58 8 L60 16 L6 30" fill="none" stroke="#1f4e8c" stroke-width="3"/><path d="M16 19 l8 -8 M30 15 l8 -8 M44 11 l8 -8" stroke="#1f4e8c" stroke-width="3"/></svg></div><div class="pbody"><h3>Court-métrage contre le harcèlement scolaire</h3><p class="psub">Gestion de projet créatif</p><p class="pwhen">2020 → 2021 · Lycée Tarek Ibn Ziad, Alger</p><ul><li>Projet porté de A à Z à 15 ans : scénario, production, tournage, montage, son, direction</li><li>« Le premier court-métrage d&#x27;une telle envergure réalisé au sein de notre lycée » (mon professeur d&#x27;informatique)</li></ul><p class="ptools">conduite de projet · montage vidéo</p></div></article></div></div></section>
+<section id="parcours"><div class="wrap"><h2>Parcours</h2><p class="lead">Des études menées en parallèle d'une expérience professionnelle continue depuis 2023.</p>
+  <div class="cols"><div><h3 class="col">Formation</h3><ul class="tl"><li><span class="when">2024 → 2027</span><div><h4>Licence Informatique</h4><p class="org">Université de Caen Normandie</p><p>Conduite de projet, aide à la décision et IA, méthodes de conception, bases de données. Fin prévue : mai 2027.</p></div></li><li><span class="when">2023 → 2024</span><div><h4>Cycle préparatoire ingénieur (1re année)</h4><p class="org">USTHB, Alger</p><p>Département Intelligence artificielle et Sciences des données.</p></div></li><li><span class="when">2023</span><div><h4>Baccalauréat série Mathématiques, mention Très Bien</h4><p class="org">Lycée Tarek Ibn Ziad, Alger</p><p>16,59/20 de moyenne, 18/20 en mathématiques.</p></div></li><li><span class="when">2021</span><div><h4>Programme STEM &amp; orientation professionnelle</h4><p class="org">American Spaces Algeria</p><p>Avec l&#x27;ambassade des États-Unis en Algérie et World Learning Algeria.</p></div></li></ul></div><div><h3 class="col">Expérience</h3><ul class="tl"><li><span class="when">depuis sept. 2026</span><div><h4>Première équipière</h4><p class="org">Domino&#x27;s Pizza, Caen · CDI étudiant</p><p>Coordination d&#x27;une équipe de 10 personnes pendant les services, y compris en forte affluence.</p></div></li><li><span class="when">avril 2025 → 2026</span><div><h4>Employée polyvalente</h4><p class="org">Domino&#x27;s Pizza, Caen</p><p>Commandes, préparation, encaissement ; vidéos promotionnelles pour les réseaux sociaux.</p></div></li><li><span class="when">2023 → 2024</span><div><h4>Secrétaire administrative</h4><p class="org">Entreprise algéroise</p><p>Accueil des clients, facturation et suivi des encaissements, en parallèle des études.</p></div></li></ul></div></div></div></section>
+<section id="competences"><div class="wrap"><h2>Compétences</h2><p class="lead">Ce que je mets au service d'un projet, du besoin métier jusqu'à la solution.</p>
+  <div class="skills"><div class="sk"><h4>Gestion de projet</h4><p>Recueil des besoins · user stories · priorisation · jalons · Agile / Scrum · Trello · Notion</p></div><div class="sk"><h4>Conception &amp; UX</h4><p>Figma · zoning · wireframes · maquettes · MVC · design patterns</p></div><div class="sk"><h4>Développement</h4><p>Java · Python · C · JavaScript · HTML / CSS · SQL · Git · Maven · JUnit · Linux</p></div><div class="sk"><h4>Intelligence artificielle</h4><p>A* · solveurs CSP · Apriori · IA générative · Claude Code · Base44</p></div><div class="sk"><h4>Savoir-être</h4><p>Aisance à l&#x27;oral · coordination d&#x27;équipe · gestion de la pression · adaptabilité · rigueur</p></div></div>
+  <h3 class="col" style="margin-top:30px">Langues</h3>
+  <div class="langs"><span class="lang"><b>Kabyle</b>langue maternelle</span><span class="lang"><b>Arabe</b>C2</span><span class="lang"><b>Français</b>C2</span><span class="lang"><b>Anglais</b>C2 · EF SET 81/100</span><span class="lang"><b>Espagnol</b>B2 · DELE (Instituto Cervantes)</span></div></div></section>
+</main>
+<footer id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="lead" style="margin-bottom:16px">Je suis disponible pour échanger sur une alternance à partir de septembre 2027.</p>
+  <div class="cta" style="margin-top:0">
+    <a class="btn pri" href="mailto:lynaiftene7@gmail.com?subject=Alternance%202027">Me contacter</a>
+    <a class="btn" href="../assets/CV_Lyna_Iftene.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+    <a class="btn" href="https://www.linkedin.com/in/lyna-iftene" target="_blank" rel="noopener">LinkedIn ↗</a>
+  </div>
+  <p class="small">© 2026 Lyna Iftene · Caen · <a href="../">voir la version créative du portfolio</a></p>
+</div></footer>
+</body>
+</html>
